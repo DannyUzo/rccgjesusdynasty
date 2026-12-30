@@ -102,6 +102,7 @@ export function Footer() {
                 { href: "/gallery", label: "Sunday Pictures" },
                 { href: "/sermons", label: "Sermons Archive" },
                 { href: "/announcements", label: "Announcements" },
+                { href: "/prayer-feedback", label: "Prayer & Feedback" },
                 { href: "/give", label: "Tithe & Offering" },
               ].map((link) => (
                 <li key={link.href}>

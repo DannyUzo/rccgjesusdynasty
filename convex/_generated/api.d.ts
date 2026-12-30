@@ -16,6 +16,7 @@ import type * as lib_auth from "../lib/auth.js";
 import type * as lib_utils from "../lib/utils.js";
 import type * as members from "../members.js";
 import type * as sessions from "../sessions.js";
+import type * as submissions from "../submissions.js";
 import type * as welfare from "../welfare.js";
 
 import type {
@@ -33,6 +34,7 @@ declare const fullApi: ApiFromModules<{
   "lib/utils": typeof lib_utils;
   members: typeof members;
   sessions: typeof sessions;
+  submissions: typeof submissions;
   welfare: typeof welfare;
 }>;
 

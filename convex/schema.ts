@@ -194,5 +194,15 @@ export default defineSchema({
     sortOrder: v.number(),
     isActive: v.boolean(),
   }).index("by_active_sortOrder", ["isActive", "sortOrder"]),
+
+  submissions: defineTable({
+    type: v.union(v.literal("prayer"), v.literal("feedback")),
+    category: v.optional(v.string()),
+    message: v.string(),
+    status: v.union(v.literal("new"), v.literal("reviewed")),
+    createdAt: v.number(),
+  })
+    .index("by_type_createdAt", ["type", "createdAt"])
+    .index("by_type_status", ["type", "status"]),
 });
 

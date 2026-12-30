@@ -14,6 +14,7 @@ import {
 import { formatReadableDate } from "@/lib/utils";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
+import { AnonymousSubmissionWidget } from "@/components/AnonymousSubmissionWidget";
 
 export default function HomePage() {
   const hubData = useQuery(api.hub.getHomeHubData);
@@ -476,8 +477,28 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. "Worship With Us" Location & Socials Band */}
-      <section className="py-20 sm:py-24 bg-[#F8F5FC]">
+      {/* 7. Anonymous Prayer Points & Feedback Section */}
+      <section id="prayer-feedback" className="py-20 sm:py-24 bg-[#F8F5FC] border-b border-purple-100">
+        <div className="max-w-4xl mx-auto px-5 sm:px-8">
+          <div className="text-center mb-10">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#5B189A]">
+              We Are Here For You
+            </span>
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.02em] text-[#1E063B] mt-2">
+              Prayer Points &amp; Anonymous Feedback
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 mt-2 max-w-xl mx-auto">
+              Need someone to agree with you in prayer, or have a suggestion to
+              make our church even better? Both tabs are 100% anonymous.
+            </p>
+          </div>
+
+          <AnonymousSubmissionWidget />
+        </div>
+      </section>
+
+      {/* 8. "Worship With Us" Location & Socials Band */}
+      <section className="py-20 sm:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#5B189A]">

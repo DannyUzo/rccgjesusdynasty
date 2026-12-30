@@ -16,6 +16,7 @@ import {
   LayoutDashboard,
   Loader2,
   LogOut,
+  MessageSquareHeart,
   QrCode,
   ShieldCheck,
   Users,
@@ -52,6 +53,12 @@ const ADMIN_NAV: {
     href: "/admin/welfare",
     label: "Welfare Alerts",
     icon: AlertTriangle,
+    roles: ["super_admin", "pastor", "welfare"],
+  },
+  {
+    href: "/admin/submissions",
+    label: "Prayer & Feedback",
+    icon: MessageSquareHeart,
     roles: ["super_admin", "pastor", "welfare"],
   },
   {
